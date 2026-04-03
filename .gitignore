@@ -1,0 +1,12 @@
+.DS_Store
+
+# add venv
+venv/
+# hw2 word_freq.txt
+word_freq.txt
+__pycache__/
+
+nltk_data/
+
+.ipynb_checkpoints/
+NLP-Final-Project/
